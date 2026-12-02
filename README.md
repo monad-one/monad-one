@@ -5,7 +5,7 @@ Here are the free, open-source tools I've built so far. They run in the browser,
 <table>
   <tr>
     <td align="center" width="96"><a href="https://github.com/csslib"><img src="https://github.com/csslib.png?size=128" width="64" alt="csslib" /></a></td>
-    <td><b><a href="https://csslib.github.io/">csslib</a></b><br />Modern CSS, made visible. <b>Atelier</b> has four visual CSS studios and <b>Vektor.css</b> is a charting library in pure CSS.</td>
+    <td><b><a href="https://csslib.github.io/">csslib</a></b><br />Modern CSS, made visible. <b>CSS Studio</b> has four visual CSS studios (animation, OKLCH gradients, CSS properties and Grid/Flexbox layouts), <b>PureCharts.css</b> is a charting library in pure CSS, and <b>CSS Docs</b> are illustrated guides to modern CSS.</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/gpuengine"><img src="https://github.com/gpuengine.png?size=128" width="64" alt="gpuengine" /></a></td>
