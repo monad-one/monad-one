@@ -5,11 +5,11 @@ Here are the free, open-source tools I've built so far. They run in the browser,
 <table>
   <tr>
     <td align="center" width="96"><a href="https://github.com/csslib"><img src="https://github.com/csslib.png?size=128" width="64" alt="csslib" /></a></td>
-    <td><b><a href="https://csslib.github.io/">csslib</a></b><br />Modern CSS, made visible. <b>CSS Studio</b> has four visual CSS studios (animation, OKLCH gradients, CSS properties and Grid/Flexbox layouts), <b>PureCharts.css</b> is a charting library in pure CSS, and <b>CSS Docs</b> are illustrated guides to modern CSS.</td>
+    <td><b><a href="https://csslib.github.io/">csslib</a></b><br />Modern CSS, made visible. <b>CSS Studio</b> has five visual CSS studios (animation, OKLCH gradients, OKLCH colour palettes with accessible design tokens, CSS properties and Grid/Flexbox layouts), <b>PureCharts.css</b> is a charting library in pure CSS, and <b>CSS Docs</b> are illustrated guides to modern CSS.</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/gpuengine"><img src="https://github.com/gpuengine.png?size=128" width="64" alt="gpuengine" /></a></td>
-    <td><b><a href="https://gpuengine.github.io/">gpuengine</a></b><br />WebGPU in the browser: the <b>wgpu3d</b> 3D library, the open-world <b>City Drive</b> game, GPU dev tools and a 12-lesson tutorial.</td>
+    <td><b><a href="https://gpuengine.github.io/">gpuengine</a></b><br />WebGPU in the browser: the <b>wgpu3d</b> 3D library, the open-world <b>City Drive</b> game, a 12-lesson tutorial and GPU dev tools, including a <b><a href="https://gpuengine.github.io/site/json-viewer/">JSON Viewer &amp; Editor</a></b> that searches huge files on the GPU, shows which array item each match is in and maps the whole structure on a canvas.</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/sqx-go"><img src="https://github.com/sqx-go.png?size=128" width="64" alt="sqx" /></a></td>
